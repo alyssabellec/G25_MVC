@@ -23,7 +23,7 @@
 
     <div class="mb-3">
         <label asp-for="Course" class="form-label"></label>
-        <input asp-for="Course" class="form-control" />
+        <input asp-for="Course" class="form-control" maxlength="60" placeholder="e.g., BSCS" />
         <span asp-validation-for="Course" class="text-danger"></span>
     </div>
 
