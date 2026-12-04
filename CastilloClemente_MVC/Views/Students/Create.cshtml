@@ -21,17 +21,11 @@
         <span asp-validation-for="Email" class="text-danger"></span>
     </div>
 
-   <div class="mb-3">
-    <label asp-for="Course" class="form-label"></label>
-    <select asp-for="Course" class="form-select">
-        <option value="">-- Select a Course --</option>
-        <option value="BSCS">BSCS</option>
-        <option value="BSIT">BSIT</option>
-        <option value="BSECE">BSECE</option>
-    </select>
-    <span asp-validation-for="Course" class="text-danger"></span>
-</div>
-
+    <div class="mb-3">
+        <label asp-for="Course" class="form-label"></label>
+        <input asp-for="Course" class="form-control" maxlength="60" placeholder="e.g., BSCS" />
+        <span asp-validation-for="Course" class="text-danger"></span>
+    </div>
 
     <button type="submit" class="btn btn-primary">Create</button>
     <a asp-action="Index" class="btn btn-secondary">Back to List</a>
